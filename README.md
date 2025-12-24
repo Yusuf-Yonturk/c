@@ -8,5 +8,5 @@ Genel olarak temel seviye konular var. Dosya isimlerinden (`ders06-atamaOperator
 **Nasıl Çalışır?**
 Klasik C dosyaları. Bir C derleyicisi (GCC gibi) ile derleyip çalıştırabilirsin.
 
-*Maksat arşiv olsun, bilgi paylaştıkça çoğalır!*
+*Bilgi paylaştıkça çoğalır!*
 
